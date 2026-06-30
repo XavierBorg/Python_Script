@@ -1,0 +1,518 @@
+¡¾2026-05-08 19:21:46,591¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 19:21:47,465¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 19:21:49,076¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 19:51:49,867¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 19:51:49,941¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 19:51:50,975¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-08 19:51:51,069¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 19:51:52,023¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 19:51:53,329¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 20:21:54,047¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 20:21:54,115¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 20:21:54,947¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-08 21:21:55,048¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 21:21:56,041¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 21:21:57,324¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 21:51:57,983¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 21:51:58,051¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 21:51:58,919¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-08 21:51:59,014¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 21:51:59,975¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 21:52:01,330¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 22:22:02,211¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 22:22:02,292¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 22:22:03,102¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-08 23:22:03,207¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 23:22:05,972¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 23:22:12,088¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 23:52:12,782¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 23:52:12,852¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-08 23:52:17,414¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-08 23:52:17,507¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-08 23:52:23,624¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-08 23:52:30,031¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 00:22:30,740¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 00:22:30,810¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 00:22:35,558¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 01:22:35,655¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 01:22:39,090¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 01:22:45,220¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 01:52:45,932¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 01:52:46,000¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 01:52:50,987¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 01:52:51,081¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 01:52:53,961¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 01:52:57,229¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 02:22:58,084¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 02:22:58,151¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 02:22:59,001¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 03:22:59,100¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 03:23:00,104¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 03:23:01,474¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 03:53:02,116¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 03:53:02,185¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 03:53:03,072¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 03:53:03,166¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 03:53:04,131¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 03:53:05,472¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 04:23:06,155¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 04:23:06,223¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 04:23:07,061¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 05:23:07,162¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 05:23:08,104¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 05:23:09,351¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 05:53:10,009¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 05:53:10,078¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 05:53:10,881¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 05:53:10,976¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 05:53:11,948¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 05:53:13,263¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 06:23:13,979¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 06:23:14,047¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 06:23:14,909¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 07:23:15,072¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 07:23:16,059¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 07:23:17,334¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 07:53:17,993¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 07:53:18,061¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 07:53:18,937¡¿
+
+(root)@(SP1) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP1) ODSP CLI> 
+
+  
+
+¡¾2026-05-09 07:53:19,031¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 07:53:19,981¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP1"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 07:53:21,316¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP4"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 08:23:22,046¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 08:23:22,124¡¿
+ Connect device OK ----172.25.251.22  
+
+¡¾2026-05-09 08:23:22,967¡¿
+
+(root)@(SP2) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP2) ODSP CLI> 
+
+  
+

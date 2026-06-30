@@ -1,0 +1,17 @@
+¡¾2026-05-09 11:50:23,392¡¿
+ Connect device OK ----172.25.251.21  
+
+¡¾2026-05-09 11:50:24,496¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP2"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+
+¡¾2026-05-09 11:50:26,475¡¿
+cmd: echo yes |/odsp/bin/odsp-cli -e "system mgt reboot -s SP3"
+************Warning !!!************: You will reboot the selected SPs, if you reboot all SPs, it will result in business interruption!!!!!!
+Are you sure to do the operate?(yes/no)
+Please input "yes" to confirm: Command completed successfully.
+  
+

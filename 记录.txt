@@ -1,0 +1,105 @@
+# 批量执行命令的模板：
+def xxx():
+    con.connect_device(xxx)
+    for i in range(1, 21):
+        local = "Thin-LUN-" + str(i).zfill(4)  # zfill(4)自动填充四位，不够前面补0
+        remote = "xxx" + str(i).zfill(4)
+        xxx  ---要执行的命令
+
+
+
+ # while True:
+    #     # if (check_vdbench(server_ip1) & check_vdbench(server_ip2)) == 1:
+    #     if com.check_vdbench(v.server_IP[1]) == 1:
+    #         print "vdbench no down..."
+    #     else:
+    #         break
+    #     tr_count = tr_count + 1
+    #     print tr_count
+    #     time.sleep(120)
+
+
+
+
+# 优化项目代码
+ 将控制台的内容也生成一份到文件中
+√1、服务器和设备IP连接优化√、连接设备ip控制台不打印√ 、v.date()得加回来√
+2、服务器和设备的命令执行不明确，得区分
+√3、ITL连接需要优化打印   ------遗留了一个问题，两个双控的initiator不同，目前以59端为准
+4、异常捕获需要学习看情况优化
+5、优化脚本：拷贝和克隆
+6、编写脚本：拆搭环境
+7、优化输入参数的模式，针对shell脚本，分为a b 模式 ，a模式就是自由输入，b模式就是从m到n去操作
+√8、写一个校验MD5值的脚本，结合拷贝任务反复校验数据
+√9、对于多个参数的批量处理1）写入单个操作中，之后调用时需要定义数组输入。缺点，不适合规律性的批量数据，只适合少量的数据；优点，调用时编写简洁 2）单个操作中仅记录操作，调用时循环调用。缺点，调用时比较繁琐
+解决方案：自动判断参数是单个lun，还是多个组成的数组，仅适配完成了快照模块（除重建激活回滚功能）
+10、优化关闭连接
+11、是不是可以优化成类的表达方式，建议新建一个简单的类试验下看是否有可行性
+12、查询类可以单独整理个脚本，和操作类命令做区分
+13、优化命令执行失败时，不返回错误继续输入的的代码，用于一些恢复环境的时候用
+
+# 常用代码汇总
+1、退出程序 exit(sys.exit())
+2、continue 跳出当前循环，不执行后面语句 ;break，跳出整个循环
+3、直接添加log信息 con.logger.info(" disk log ")
+4、stdin,输入的命令  stdout,命令返回的结果  stderr，命令错误时返回的结果  res,err = stdout.read ,stdout.read
+5、简洁的判断语句写法 c = a if a>b else b
+6、正则表达式， 匹配Copy Status:后面的值
+    pattern = r"Copy Status: (\w+)"  #匹配规则
+    match = re.search(pattern, con.cmdReturn(cmd1))
+    copy_status = match.group(1)
+7、字符串查找，  返回第一个成功的匹配。如果匹配失败，则返回None ；if re.search(v.cmd_ok, res) is None:
+8、列表的添加：b.append(item)
+
+# 快捷键
+1、自动排版  Ctr+alt+L
+2、隐藏全部函数 Ctrl+shift+ -   （不带shift就是对单个函数操作）
+3、全局替换 Ctrl + Shift + R
+
+
+# 常见的错误情况
+1、连接问题, 服务器或者设备的IP连接切换有误、建议都在函数里添加连接和断开，不然容易忘记
+File "F:\Python_Script\pop\conn.py", line 14, in cmdResult
+    stdin, stdout, stderr = con.ssh.exec_command(v.env + cmd, 2)
+  File "C:\Python27\lib\site-packages\paramiko\client.py", line 363, in exec_command
+    chan = self._transport.open_session()
+AttributeError: 'NoneType' object has no attribute 'open_session'
+
+2、对象类型问题，无法连接“str”和“tuple”
+print con.cmdResult(cmd) + "%s rollback  " % (args[0]) + v.date(),
+TypeError: cannot concatenate 'str' and 'tuple' objects
+Exception in thread Thread-1 (most likely raised during interpreter shutdown):
+
+3、这里如果不调用 stdout.read()，虽然没有报错，但会实际没有执行
+stdin, stdout, stderr = con.ssh.exec_command(v.env + cmd)
+res = stdout.read()
+
+4、编码转换
+str. encode()   将 str 类型转换成 bytes 类型，这个过程也称为“编码”
+str.decode()    将 bytes 类型的二进制数据转换为 str 类型，这个过程也称为“解码”
+Python 3.x 默认采用 UTF-8 编码格式，有效地解决了中文乱码的问题
+
+10min钟内连设备
+def connect_device_in_ten_min(sp1_addr, sp2_addr):
+    count = 0
+    while count < 10:
+        out_1 = connect_device(sp1_addr)
+        if out_1 == 0:
+            return 0
+        else:
+            out_2 = connect_device(sp2_addr)
+            if out_2 == 0:
+                return 0
+            else:
+                time.sleep(60)
+                count = count + 1
+                continue
+    return -1
+
+显示等待时间进度
+def wait_process(time_wait):
+    for i in range(1, time_wait + 1):
+        print 'time wait (%ss) : '%time_wait + str(i) + 's',
+        sys.stdout.write("\r")
+        time.sleep(1)
+    sys.stdout.write("\n")

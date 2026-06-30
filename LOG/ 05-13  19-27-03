@@ -1,0 +1,631 @@
+¡¾2026-05-13 19:27:03,256¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 19:27:04,030¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 19:27:09,437¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 20:07:10,456¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 20:07:10,531¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 20:07:11,848¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 20:07:11,950¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 20:07:12,759¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 20:07:18,186¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 20:47:19,005¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 20:47:19,091¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 20:47:23,581¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 20:47:23,693¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 20:47:24,562¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 20:47:30,018¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 21:27:31,009¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 21:27:31,094¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 21:27:32,045¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 21:27:32,134¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 21:27:32,946¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 21:27:38,391¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 22:07:39,225¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 22:07:39,301¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 22:07:40,302¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 22:07:40,397¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 22:07:41,260¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 22:07:46,655¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 22:47:47,460¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 22:47:47,546¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 22:47:51,637¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 22:47:51,732¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 22:47:52,679¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 22:47:58,154¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 23:27:59,052¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 23:27:59,128¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-13 23:28:00,085¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-13 23:28:00,187¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-13 23:28:00,995¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-13 23:28:06,414¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 00:08:07,303¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 00:08:07,378¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 00:08:08,689¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 00:08:08,799¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 00:08:09,657¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 00:08:15,030¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 00:48:15,973¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 00:48:16,060¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 00:48:17,000¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 00:48:17,088¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 00:48:17,912¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 00:48:23,515¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 01:28:24,511¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 01:28:24,586¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 01:28:26,468¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 01:28:26,561¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 01:28:27,459¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 01:28:32,975¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 02:08:33,840¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 02:08:33,914¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 02:08:34,879¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 02:08:34,969¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 02:08:35,814¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 02:08:41,271¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 02:48:42,097¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 02:48:42,173¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 02:48:43,194¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 02:48:43,308¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 02:48:44,163¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 02:48:49,798¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 03:28:50,676¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 03:28:50,752¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 03:28:52,585¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 03:28:52,678¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 03:28:53,484¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 03:28:58,940¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 04:08:59,771¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 04:08:59,846¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 04:09:00,819¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 04:09:00,910¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 04:09:01,709¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 04:09:07,110¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 04:49:07,981¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 04:49:08,057¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 04:49:09,046¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 04:49:09,138¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 04:49:10,021¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 04:49:15,473¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 05:29:16,354¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 05:29:16,431¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 05:29:17,434¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 05:29:17,525¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 05:29:18,346¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 05:29:23,832¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 06:09:24,791¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 06:09:24,868¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 06:09:30,428¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 06:09:30,526¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 06:09:31,303¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 06:09:36,764¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 06:49:37,610¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 06:49:37,685¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 06:49:38,615¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 06:49:38,707¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 06:49:39,686¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 06:49:45,117¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 07:29:45,974¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 07:29:46,058¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 07:29:47,083¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 07:29:47,175¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 07:29:47,979¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 07:29:53,454¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 08:09:54,304¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 08:09:54,379¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 08:09:55,362¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 08:09:55,454¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 08:09:56,256¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 08:10:01,729¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 08:50:02,582¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 08:50:02,656¡¿
+ Connect device OK ----172.25.90.54  
+
+¡¾2026-05-14 08:50:03,661¡¿
+
+(root)@(SP4) ODSP CLI> ha mgt getstatus
+System HA Status       : normal
+SP1 HA Running Status  : single
+SP2 HA Running Status  : single
+SP3 HA Running Status  : single
+SP4 HA Running Status  : single
+
+Command completed successfully.
+(root)@(SP4) ODSP CLI> 
+
+  
+
+¡¾2026-05-14 08:50:03,771¡¿
+ Connect device OK ----172.25.90.51  
+
+¡¾2026-05-14 08:50:04,518¡¿
+cmd: echo "dcport1 disable" > /sys/class/bnxt_en/link
+res:   
+
+¡¾2026-05-14 08:50:10,004¡¿
+cmd: echo "dcport1 enable" > /sys/class/bnxt_en/link
+res:   
+
